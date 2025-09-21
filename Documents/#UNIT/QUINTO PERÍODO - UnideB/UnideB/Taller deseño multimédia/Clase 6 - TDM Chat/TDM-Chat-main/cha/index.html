@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Chat - UCA</title>
+</head>
+<body>
+
+  <!-- Login -->
+  <section id="login">
+    <header>
+      <h1>UCA Universidad Católica Americana</h1>
+      <!-- En mobile puede aparecer botón regresar -->
+      <button class="btn-regresar">Regresar</button>
+    </header>
+    <form>
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" placeholder="Correo">
+
+      <label for="password">Contraseña</label>
+      <input type="password" id="password" placeholder="Contraseña">
+
+      <button type="submit">Ingresar</button>
+    </form>
+  </section>
+
+  <!-- Selección de Rol -->
+  <section id="roles">
+    <h2>Seleccione su rol</h2>
+    <ul>
+      <li>Administrador</li>
+      <li>Monitor</li>
+      <li>Estudiante</li>
+    </ul>
+  </section>
+
+  <!-- Lista de Tutores Activos -->
+  <section id="tutores">
+    <header>
+      <h2>Tutores activos</h2>
+      <button class="btn-salir">Cerrar Sesión</button>
+      <button class="btn-regresar">Regresar</button>
+    </header>
+
+    <div class="tutor">
+      <p><strong>Tutor...</strong></p>
+      <p>Rol del tutor...</p>
+    </div>
+    <div class="tutor">
+      <p><strong>Tutor...</strong></p>
+      <p>Rol del tutor...</p>
+    </div>
+    <!-- Repetir según cantidad -->
+  </section>
+
+  <!-- Lista de Estudiantes -->
+  <section id="estudiantes">
+    <header>
+      <h2>Estudiantes</h2>
+      <button class="btn-salir">Cerrar Sesión</button>
+      <button class="btn-regresar">Regresar</button>
+    </header>
+
+    <div class="estudiante">Nombre...</div>
+    <div class="estudiante">Nombre...</div>
+    <div class="estudiante">Nombre...</div>
+    <!-- Repetir -->
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>Preguntas Frecuentes</h2>
+    <article>
+      <h3>¿Cómo ingreso como estudiante, monitor o administrador?</h3>
+      <p>Seleccione el botón correspondiente en la pantalla de inicio e introduzca sus credenciales.</p>
+    </article>
+    <article>
+      <h3>¿Puedo cambiar mi rol después de iniciar sesión?</h3>
+      <p>Debe cerrar sesión y volver a entrar seleccionando el rol correcto.</p>
+    </article>
+    <article>
+      <h3>¿A quién puedo acudir si sigo teniendo problemas?</h3>
+      <p>Contacte con el área de soporte técnico de la universidad.<br>Tel. 313 33 33 333</p>
+    </article>
+  </section>
+
+  <!-- Administración de Monitores -->
+  <section id="admin-monitores">
+    <h2>Editar Monitor</h2>
+    <form>
+      <label for="nombre-editar">Nombre</label>
+      <input type="text" id="nombre-editar">
+
+      <label for="rol-editar">Rol</label>
+      <input type="text" id="rol-editar">
+
+      <button>Editar</button>
+    </form>
+
+    <h2>Nuevo Monitor</h2>
+    <form>
+      <label for="correo-nuevo">Correo</label>
+      <input type="email" id="correo-nuevo">
+
+      <label for="nombre-nuevo">Nombre</label>
+      <input type="text" id="nombre-nuevo">
+
+      <label for="rol-nuevo">Rol</label>
+      <input type="text" id="rol-nuevo">
+
+      <button>Guardar</button>
+      <button>Eliminar</button>
+    </form>
+  </section>
+
+</body>
+</html>

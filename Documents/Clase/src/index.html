@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Juego pokéAPI</title>
+</head>
+<body>
+    <div class="card">
+        <img id="char-img" src="" alt="">
+        <h2 id="char-name"></h2>
+        <p></p>
+        <div id="pokemon-modal" class="modal hidden">
+        <div class="modal content">
+            <span id="close-modal">&times;</span>
+            <img id="modal-img" src="" alt="pokemon grande">
+
+            <p id="modal-id" class="pokemon-id"></p>
+
+            <div class="modal-info">
+                <p><strong>Altura:</strong> <span id="modal-height"></span> m</p>
+                <p><strong>Peso</strong> <span id="modal-weight"> kg</span></p>
+                <p><strong>Habilidades</strong> <span id="modal-abilities"></span></p>
+            </div>
+
+            <div id="modal-stats" class="modal-stats"></div>
+        </div>
+        <div class="buttons">
+            <button type="button" class="prev">Anterior</button>
+            <button type="button" class="next">Siguiente</button>
+            
+        </div>
+    </div>
+         
+    </div>
+    </body>
+</html>
+
+<script type="module" src="./main.js"></script>
